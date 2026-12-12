@@ -339,3 +339,4 @@ date,belgium_mean_daily_max_c,historic_norm_c,anomaly_c,status,weighting,grid_po
 2026-12-04,8.02,5.7,2.32,era5t,cosine_latitude,61
 2026-12-05,5.51,5.59,-0.08,era5t,cosine_latitude,61
 2026-12-06,2.72,5.51,-2.79,era5t,cosine_latitude,61
+2026-12-07,1.27,5.46,-4.19,era5t,cosine_latitude,61
